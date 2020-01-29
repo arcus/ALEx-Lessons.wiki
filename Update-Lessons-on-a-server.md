@@ -10,11 +10,8 @@
      >`cd Lessons`     
      >`git pull https://arcus@github.com/arcus/ALEx-Lessons`   
      >`cd ..`       
-     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`
-   
-Don't worry about the `failed to create` messages. Then    
-
-     > `exit`       
+     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`. Don't worry about the `failed to create` messages.        
+     >`exit`       
 
 3. `cd /srv/shiny-server/`
 
