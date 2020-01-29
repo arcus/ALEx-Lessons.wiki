@@ -2,7 +2,7 @@
    * The development ("dev") server is `reslnarcusedu01.research.chop.edu` (you can update this server any time)
    * The operations ("ops") server is `reslnarcedup01.research.chop.edu` or `alex.arcus.chop.edu` (do not log in to this server unless you have checked with the project owner first. Currently that is Sheila Braun.)
 
-2. Type the following lines one by one, giving each one sufficient time to execute:
+2. Type the following lines one by one, giving each one sufficient time to execute. Don't worry about the `failed to create` messages.     
      >`sudo su shiny`      
      >`git -C /srv/shiny-server/ModuleTable reset --hard origin/master`      
      >`git -C /srv/shiny-server/ModuleTable pull`      
@@ -10,7 +10,7 @@
      >`cd Lessons`     
      >`git pull https://arcus@github.com/arcus/ALEx-Lessons`   
      >`cd ..`       
-     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`. Don't worry about the `failed to create` messages.        
+     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`            
      >`exit`       
 
 3. `cd /srv/shiny-server/`
