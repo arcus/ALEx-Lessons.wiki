@@ -19,4 +19,4 @@
 
 6. If all is well, `exit`.
 
-7. If you have admin privileges on the dev server, repeat the process for it. 
+7. If you have admin privileges on the dev server, repeat the process for it. Otherwise—you're all set!
