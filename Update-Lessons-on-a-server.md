@@ -4,11 +4,16 @@
 
 2. Type the following lines one by one, giving each one sufficient time to execute:
      >`sudo su shiny`      
-     >`git -C /srv/shiny-server/ModuleTable reset --hard origin/master`     
-     >`git -C /srv/shiny-server/ModuleTable pull`     
-     >`git -C /srv/shiny-server/Lessons/ reset --hard`     
-     >`git -C /srv/shiny-server/Lessons/ pull`     
-     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`   
+     >`git -C /srv/shiny-server/ModuleTable reset --hard origin/master`      
+     >`git -C /srv/shiny-server/ModuleTable pull`      
+     >`git -C /srv/shiny-server/Lessons/ reset --hard`        
+     >`cd Lessons`     
+     >`git pull https://arcus@github.com/arcus/ALEx-Lessons`   
+     >`cd ..`       
+     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`
+   
+Don't worry about the `failed to create` messages. Then    
+
      >`exit`       
 
 3. `cd /srv/shiny-server/`
