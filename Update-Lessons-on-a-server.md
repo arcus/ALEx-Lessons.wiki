@@ -14,7 +14,7 @@
    
 Don't worry about the `failed to create` messages. Then    
 
-     >`exit`       
+     > `exit`       
 
 3. `cd /srv/shiny-server/`
 
