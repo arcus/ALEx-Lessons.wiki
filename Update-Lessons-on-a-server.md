@@ -19,4 +19,4 @@
 
 6. If all is well, `exit`.
 
-7. If you have admin privileges on the other server, repeat the process for it. Otherwise—you're all set!
+7. If you have admin privileges on the other server, repeat this process for it. Otherwise—you're all set!
