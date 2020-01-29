@@ -1,6 +1,6 @@
 1. Log in to one of the CHOP servers:
-   * The development ("dev") server is `reslnarcusedu01.research.chop.edu`
-   * The operations ("ops") server is `reslnarcedup01.research.chop.edu` or `alex.arcus.chop.edu` (both names point to the same server)
+   * The development ("dev") server is `reslnarcusedu01.research.chop.edu` (you can update this server any time)
+   * The operations ("ops") server is `reslnarcedup01.research.chop.edu` or `alex.arcus.chop.edu` (do not log in to this server unless you have checked with the project owner first. Currently that is Sheila Braun.)
 
 2. Type the following lines one by one, giving each one sufficient time to execute:
      >`sudo su shiny`      
@@ -15,4 +15,8 @@
 
 4. `ls -l`
 
-5. Confirm that the dates are updated as of today. 
+5. Confirm that the dates are updated as of today.
+
+6. If all is well, `exit`.
+
+7. If you have admin privileges on the dev server, repeat the process for it. 
