@@ -1,5 +1,5 @@
 1. Log in to one of the CHOP servers:
-   * The development ("dev") server is `reslnarcusedu01.research.chop.edu` (you can update this server any time)
+   * The development ("dev") server is `reslnarcusedu01.research.chop.edu`. You can update this server any time you like.    
    * The operations ("ops") server is `reslnarcedup01.research.chop.edu` or `alex.arcus.chop.edu`. Do not log in to this server unless you have checked with the project owner first. Currently that is Sheila Braun.
 
 2. Type the following lines one by one, giving each one sufficient time to execute. Don't worry about the `failed to create` messages.     
