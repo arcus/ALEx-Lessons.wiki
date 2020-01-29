@@ -3,7 +3,7 @@
    * The operations ("ops") server is `reslnarcedup01.research.chop.edu` or `alex.arcus.chop.edu` (both names point to the same server)
 
 2. Type the following lines one by one, giving each one sufficient time to execute:
-     >`sudo su shiny      
+     >`sudo su shiny`      
      >`git -C /srv/shiny-server/ModuleTable reset --hard origin/master`     
      >`git -C /srv/shiny-server/ModuleTable pull`     
      >`git -C /srv/shiny-server/Lessons/ reset --hard`     
