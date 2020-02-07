@@ -12,7 +12,7 @@
      >`cd ..`       
      >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`            
      >`exit`       
-     >`cd /srv/shiny-server/`
+     >`cd /srv/shiny-server/`    
      >`ls -l`
 
 5. Confirm that the dates are updated as of today.
