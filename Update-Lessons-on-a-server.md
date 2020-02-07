@@ -7,14 +7,7 @@
      >`git -C /srv/shiny-server/ModuleTable reset --hard origin/master`      
      >`git -C /srv/shiny-server/ModuleTable pull`      
      >`git -C /srv/shiny-server/Lessons/ reset --hard`        
-     >`cd Lessons`    
-     >`git clone git@github.com:arcus/ALEx-Lessons.git /srv/shiny-server/Lessons/`
-     >`git pull https://arcus@github.com/arcus/ALEx-Lessons`   # Ian, should this line be deleted?     
-     >`cd ..`       
-     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`            
-     >`exit`       
-     >`cd /srv/shiny-server/`    
-     >`ls -l`
+     >`git -C /srv/shiny-server/ModuleTable pull` 
 
 5. Confirm that the dates are updated as of today.
 
