@@ -7,7 +7,8 @@
      >`git -C /srv/shiny-server/ModuleTable reset --hard origin/master`      
      >`git -C /srv/shiny-server/ModuleTable pull`      
      >`git -C /srv/shiny-server/Lessons/ reset --hard`        
-     >`git -C /srv/shiny-server/ModuleTable pull` 
+     >`git -C /srv/shiny-server/Lessons pull` 
+     >`ln -s /srv/shiny-server/Lessons/* /srv/shiny-server`
 
 5. Confirm that the dates are updated as of today.
 
