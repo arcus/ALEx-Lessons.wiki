@@ -13,4 +13,5 @@ The lesson content is stored on a public GitHub.com repository [github.com/arcus
 The lesson content is cloned from the public GitHub.com repository into /srv/shiny-server/Lessons/. Because of the aforementioned limitations on page service by Shiny Server, the lesson content is symbolically linked (with `ln -s`) during server setup and also whenever new content is pulled. 
 
 ## ModuleTable Repository
-Metadata about available lessons is stored in a flat text file ModuleTable.csv. This file is stored in a public GitHub.com repository [ianmcampbell/ModuleTable](https://github.com/ianmcampbell/ModuleTable).
+Metadata about available lessons is stored in a flat text file, `ModuleTable.csv`. This file is stored in a public GitHub.com repository [ianmcampbell/ModuleTable](https://github.com/ianmcampbell/ModuleTable). 
+
