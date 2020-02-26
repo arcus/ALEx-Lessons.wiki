@@ -1,7 +1,7 @@
 # Under the Hood
 This diagram shows the relationship between the key software that make up the core functionality of ALEx. 
 
-![](https://raw.githubusercontent.com/ianmcampbell/Arcus-Modular-Education-Support-System-Setup/master/ALEx-Core-Functionality.png)
+[![](https://raw.githubusercontent.com/ianmcampbell/Arcus-Modular-Education-Support-System-Setup/master/ALEx-Core-Functionality.png)](https://raw.githubusercontent.com/ianmcampbell/Arcus-Modular-Education-Support-System-Setup/master/ALEx-Core-Functionality.png)
 
 ## Shiny Server
 The software that actually makes the content available, manages simultaneous connections and ensures security of the server is (Shiny Server)[https://rstudio.com/products/shiny/shiny-server/]. Due to design decisions of this open source software, web apps can only be served from a single directory on the filesystem. We use the default `/srv/shiny-server/` location.
