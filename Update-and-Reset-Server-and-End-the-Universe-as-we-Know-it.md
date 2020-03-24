@@ -1,3 +1,5 @@
+THIS HAPPENS ONLY AS A GROUP DECISION
+
 Note: use your own login info, not Ian's.
 
 ```
