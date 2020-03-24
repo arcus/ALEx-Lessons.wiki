@@ -1,3 +1,5 @@
+Use this to update lessons on either the dev or the ops server.
+
 1. Log in to one of the CHOP servers:
    * The development ("dev") server is `reslnarcusedu01.research.chop.edu`. You can update this server any time you like.    
    * The operations ("ops") server is `reslnarcedup01.research.chop.edu` or `alex.arcus.chop.edu`. Do not log in to this server unless you have checked with the project owner first. Currently that is Sheila Braun.
