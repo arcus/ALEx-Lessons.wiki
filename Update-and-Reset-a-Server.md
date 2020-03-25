@@ -1,4 +1,4 @@
-Because this process deletes any apps on the target server, THIS HAPPENS ONLY AS A GROUP DECISION and with careful planning. 
+**Because this process deletes any apps on the target server, THIS HAPPENS ONLY AS A GROUP DECISION and with careful planning.** 
 
 Note: use your own login info, not Ian's.
 
