@@ -1,4 +1,4 @@
-Use this to update lessons on either the dev or the ops server.
+### Use this to update lessons on either the dev or the ops server. It does not alter any apps on the target server and can be safely used for either the dev or the ops server.
 
 1. Log in to one of the CHOP servers:
    * The development ("dev") server is `reslnarcusedu01.research.chop.edu`. You can update this server any time you like.    
