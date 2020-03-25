@@ -11,7 +11,6 @@ Please push all lesson updates first to the dev server for testing, then notify 
 ## Next Steps
 
 1. Add Laura McNamara's web page designs to the dev server (front end development)
-2. Create a process for pushing the dev server image to the ops server (docker?) such that we can release lessons frequently to the public in a CI/CD  
-
+2. Create a process for pushing the dev server image to the ops server (docker?) such that we can release lessons frequently to the public in a CI/CD  model.
 
 
